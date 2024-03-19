@@ -1,8 +1,8 @@
 > # Welcome
 > # Installation
-> > ## Ubuntu
+> > ## [Ubuntu 22.04](https://github.com/Akiyaaaaaa/frappe/wiki/Ubuntu-22.04)
 > > ## Docker
 > # Setup Project
-> > ## Frappe App
+> > ## [Frappe App](https://github.com/Akiyaaaaaa/frappe/wiki/Frappe-App)
 > > ## Frappe Site
 > # API
