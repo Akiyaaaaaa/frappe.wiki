@@ -1,15 +1,22 @@
 # Membuat Custom Rest HTTP Api
+
 > Semua command `bench` harus di lakukan di dalam folder _frappe-bench_ atau folder _init_ dari `bench`
+
 ## List docs
+
 - [Membuat Custom Rest HTTP Api](#membuat-custom-rest-http-api)
   - [List docs](#list-docs)
 
 ## 1.0 Membuat App baru
+
 ### 1.1 Bench Command new-app
+
 ```bash
 bench new-app nama_app # tidak boleh ada spasi
 ```
+
 ini yang akan di minta oleh `bench`
+
 ```txt
 App Title [Nama App]: Nama App
 App Description: Deskripsi app
@@ -19,64 +26,102 @@ App License (agpl-3.0, apache-2.0, bsd-2-clause, bsd-3-clause, bsl-1.0, cc0-1.0,
 Create GitHub Workflow action for unittests [y/N]:
 'test_app' created at /workspace/frappe-bench/apps/test_app
 ```
+
 | Name                          | Keterangan                                                                                |
-|-------------------------------|-------------------------------------------------------------------------------------------|
+| ----------------------------- | ----------------------------------------------------------------------------------------- |
 | Title                         | Isi nama app kamu yang akan di Publish, atau yang akan tampil nanti di Dashboard UI about |
 | Description                   | Deskripsi App                                                                             |
 | Publisher                     | Nama Publisher app                                                                        |
 | License                       | skip (enter) dengan default menggunakan MIT License                                       |
 | Workflow action for unittests | No                                                                                        |
 | Branch Name                   | by default it's develop, change it if yout want                                           |
+
 ---
 
 ### 1.2 Installing app to site
+
 ```bash
 bench --site your_site.local install-app nama_app
 ```
+
 ganti `your_site.local` dengan _site_ mu, dan `nama_app` dengan nama app yang tadi sudah di create. jawaban nya akan seperti ini
+
 ```txt
 Installing nama_app...
 Updating Dashboard for nama_app
 ```
 
 ### 1.3 Pastikan app sudah terinstall di site
+
 Masuk ke UI/Dashboard Frappe, Click _Help_-> _About_.
+
 > Di sini saya membuat app dengan title _Tutorial App_ dengan branch _dev_
 
 ![image](https://github.com/Akiyaaaaaa/frappe/assets/76798963/6f13de67-95c5-428a-9f4c-f790b398da8e)
 
 Done
+
 ## 2.0 Membuat DocType
+
 ### 2.1 Masuk ke dalam frappe ui
+
 Biasanya URL nya adalah: `http://site_kamu.local:8000` [http://site_kamu.local:8000](http://site_kamu.local:8000)
+
 ### 2.2 Masuk ke dalam Page Build
+
 ![image](https://github.com/Akiyaaaaaa/frappe/assets/76798963/ead1fb19-d2b6-4be8-b15a-f43821ea2c37)
+
 ### 2.3 Click shortcut DocType
+
 ![image](https://github.com/Akiyaaaaaa/frappe/assets/76798963/ae59597d-e7cf-4dd6-ab23-0c9d3c0908d3)
+
 ### 2.4 Click add DocType
+
 ![image](https://github.com/Akiyaaaaaa/frappe/assets/76798963/59c816f0-e803-4112-8817-b628ffe94a65)
+
 ### 2.5 Add new DocType
+
 ![image](https://github.com/Akiyaaaaaa/frappe/assets/76798963/89cb531c-37ec-423f-8993-3ccfec74c0c6)
+
 | Name         | Keterangan                                                                                                                       |
-|--------------|----------------------------------------------------------------------------------------------------------------------------------|
+| ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
 | Doctype Name | Di isi sembarang sesuai dengan nama yang di inginkan dari doctype tersebut, doctype ini sama dengan tabel jika di dalam database |
 | Module       | Title dari app kalian                                                                                                            |
-Jika sudah click Add / Save, Lanjut
+
+Jika sudah click Create & Continue.
+
+### 2.6 Setup Table
+
+![1710890016232](image/Build-Custom-Rest-HTTP-API/1710890016232.png)
+
+**Add a new section > Add field > Data**
+
+![1710890224623](image/Build-Custom-Rest-HTTP-API/1710890224623.png)
+
+**Save**
+
 ## 3.0 Membuka VS-Code ke dalam apps
+
 ### 3.1 Masuk ke directory `frappe-bench` atau _init name_ kamu, setelah itu buka dir `apps`, dan buka dir app kamu.
+
 ```bash
 cd frappe-bench/apps/tutorial_app/
 ```
+
 ### 3.2 Membuka VS-Code
+
 ```bash
 code .
 ```
+
 ![image](https://github.com/Akiyaaaaaa/frappe/assets/76798963/8bf45da4-53c2-45fa-bf36-3c3bced5ac0b)
 
 **Done**
 
 ## 4.0 Membuat file api
+
 Dalam Structure default frappe app
+
 ```bash
 /workspace/frappe-bench/apps/tutorial_app/
 ├── license.txt
@@ -106,15 +151,22 @@ Dalam Structure default frappe app
     │       └── __init__.cpython-311.pyc
     └── www
 ```
+
 masuk ke dalam folder `tutorial_app`, lalu create new folder `api`. setelah nya nanti kita akan membuat method method api di dalam folder tersebut
+
 > `tutorial_app` ini akan menyesuaikan dengan nama app yang di create
+
 ## 5.0 CRUD Dasar
-Setelah membuat folder`api` sebelumnya, sekarang kita akan masuk ke materi inti yaitu CRUD Dasar.
+
+Setelah membuat folder `api` sebelumnya, sekarang kita akan masuk ke materi inti yaitu CRUD Dasar.
 
 Sebelum lanjut CRUD, alangkah baiknya kita men testing terlebih dahulu
+
 ### 5.1 Test API
+
 buat file baru di folder `api` dengan nama `test.py`
 lalu isikan seperti ini
+
 ```python
 import frappe
 
@@ -123,6 +175,7 @@ def hello():
     frappe.response['message'] = "Hello World"
     return
 ```
+
 `import frappe` : mengimport module frappe
 
 `@frappe.whitelist( allow_guest=True,methods=['GET'])` : whitelist guest, dengan method GET
@@ -137,15 +190,20 @@ Mari kita test di postman dengan endpoint `/api/method/tutorial_app.api.test.hel
 ![image](https://github.com/Akiyaaaaaa/frappe/assets/76798963/8f4f10e5-01d8-4c0b-a36f-0f85b6a164ee)
 ![image](https://github.com/Akiyaaaaaa/frappe/assets/76798963/e757b955-378b-444f-9f4c-60fd6b8244c0)
 
-jika sudah dapat response dari API yang memberikan nilai JSON 
+jika sudah dapat response dari API yang memberikan nilai JSON
+
 ```json
 {
     "message": "Hello World"
 }
 ```
+
 maka kita bisa lanjut ke tahap selanjut nya, yaitu **READ**
+
 ### 5.2 Read
+
 Buat dahulu file `read.py` di dalam folder api tersebut. lalu isi kan code seperti ini
+
 ```python
 
 ```
