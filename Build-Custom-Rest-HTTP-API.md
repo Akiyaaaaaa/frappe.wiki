@@ -19,7 +19,7 @@
     - [2.6 Setup Table](#26-Setup-Table)
     - [2.7 Menambahkan Role ke Doctype](#27-Menambahkan-Role-ke-Doctype)
   - [3.0 Membuka VS-Code ke dalam apps](#30-Membuka-VS-Code-ke-dalam-apps)
-    - [3.1 Masuk ke directory frappe-bench atau init name kamu, setelah itu buka dir apps, dan buka dir app kamu](#31-Masuk-ke-directory-frappe-bench-atau-init-name-kamu-setelah-itu-buka-di-apps-dan-buka-dir-app-kamu)
+    - [3.1 Masuk ke directory frappe-bench atau init name kamu, setelah itu buka dir apps, dan buka dir app kamu](#31-masuk-ke-directory-frappe-bench-atau-init-name-kamu-setelah-itu-buka-dir-apps-dan-buka-dir-app-kamu)
     - [3.2 Membuka VS-Code](#32-membuka-vs-code)
   - [4.0 Membuat file api](#40-Membuat-file-api)
   - [5.0 CRUD Dasar](#50-CRUD-Dasar)
