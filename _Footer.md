@@ -1,1 +1,0 @@
-> Next: [Frappe App](https://github.com/Akiyaaaaaa/frappe/wiki/Frappe-App)
