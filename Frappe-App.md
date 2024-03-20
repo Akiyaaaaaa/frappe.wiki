@@ -96,3 +96,6 @@ apps/your_app_name
 * hooks.py: File Python yang memungkinkan Anda untuk memperluas atau mengubah fungsionalitas standar yang disediakan oleh framework Frappe.
 
 * pyproject.toml: File konfigurasi yang menentukan bagaimana aplikasi Anda dibangun. Anda dapat secara opsional menambahkan dependensi Python pihak ketiga di sini yang akan diinstal saat aplikasi Anda diinstal.
+
+> Prev: [Frappe App](https://github.com/Akiyaaaaaa/frappe/wiki/Frappe-App)
+> Next: [API](https://github.com/Akiyaaaaaa/frappe/wiki/Build-Custom-Rest-HTTP-API)
