@@ -1,6 +1,6 @@
 # Berkenalan dengan Frappe App
 
-## Apa itu Frappe App?
+## Apa itu Frappe App ?
 
 Aplikasi Frappe adalah berbagai aplikasi atau modul yang dibangun di atas framework Frappe. Frappe sendiri adalah framework pengembangan aplikasi web full-stack yang ditulis dalam Python dan JavaScript. Framework ini dirancang untuk memudahkan pembuatan dan kustomisasi aplikasi web. Frappe menyediakan rangkaian fitur yang kaya, termasuk lapisan ORM (Object Relational Mapping) yang handal, autentikasi pengguna, manajemen izin, dan framework UI yang komprehensif.
 
