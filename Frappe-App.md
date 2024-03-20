@@ -97,5 +97,10 @@ apps/your_app_name
 
 * pyproject.toml: File konfigurasi yang menentukan bagaimana aplikasi Anda dibangun. Anda dapat secara opsional menambahkan dependensi Python pihak ketiga di sini yang akan diinstal saat aplikasi Anda diinstal.
 
+***
+
 > Prev: [Frappe App](https://github.com/Akiyaaaaaa/frappe/wiki/Frappe-App)
+
+***
+
 > Next: [API](https://github.com/Akiyaaaaaa/frappe/wiki/Build-Custom-Rest-HTTP-API)
