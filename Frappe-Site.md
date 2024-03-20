@@ -1,6 +1,6 @@
 # Berkenalan dengan Frappe Site
 
-# Apa itu Frappe Site ?.
+# Apa itu Frappe Site ?
 
 Frappe site mengacu pada instansi atau instalasi aplikasi web yang dibuat menggunakan framework Frappe. Setiap frappe site mewakili penerapan terpisah dari suatu aplikasi web, biasanya disesuaikan untuk organisasi, proyek, atau kasus penggunaan tertentu.
 
