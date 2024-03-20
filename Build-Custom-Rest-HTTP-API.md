@@ -343,3 +343,53 @@ def delete(id):
 ### 5.6 Referensi
 
 [Frappe Docukemntasi - Database Api](https://frappeframework.com/docs/user/en/api/database)
+
+## 6.0 Final
+
+### 6.1 Final Directory structure
+
+```bash
+/workspace/frappe-bench/apps/tutorial_app/
+├── license.txt
+├── pyproject.toml
+├── README.md
+└── tutorial_app
+    ├── api
+    │   ├── create.py
+    │   ├── delete.py
+    │   ├── __pycache__
+    │   │   ├── create.cpython-311.pyc
+    │   │   ├── delete.cpython-311.pyc
+    │   │   ├── read.cpython-311.pyc
+    │   │   ├── test.cpython-311.pyc
+    │   │   └── update.cpython-311.pyc
+    │   ├── read.py
+    │   ├── test.py
+    │   └── update.py
+    ├── config
+    │   └── __init__.py
+    ├── hooks.py
+    ├── __init__.py
+    ├── modules.txt
+    ├── patches.txt
+    ├── public
+    │   ├── css
+    │   └── js
+    ├── __pycache__
+    │   ├── hooks.cpython-311.pyc
+    │   └── __init__.cpython-311.pyc
+    ├── templates
+    │   ├── includes
+    │   ├── __init__.py
+    │   └── pages
+    │       └── __init__.py
+    ├── tutorial_app
+    │   ├── __init__.py
+    │   └── __pycache__
+    │       └── __init__.cpython-311.pyc
+    └── www
+```
+
+### 6.2 Final Example Postman
+
+[Nyuuk - Frappe Tutorial](https://documenter.getpostman.com/view/27727363/2sA358cQem#e9b958a6-f7a6-4d65-8756-cf313f94fbbd)
