@@ -6,6 +6,8 @@
 
 - [Membuat Custom Rest HTTP Api](#membuat-custom-rest-http-api)
   - [List docs](#list-docs)
+  - [1.0 Membuat App Baru](#1-0-membuat-app-baru)
+    - [1.1 Bench Command new app](#1.1-bench-command-new-app)
 
 ## 1.0 Membuat App baru
 
@@ -97,6 +99,18 @@ Jika sudah click Create & Continue.
 **Add a new section > Add field > Data**
 
 ![1710890224623](image/Build-Custom-Rest-HTTP-API/1710890224623.png)
+
+**Save**
+
+### 2.7 Menambahkan Role ke Doctype
+
+![1710890467421](image/Build-Custom-Rest-HTTP-API/1710890467421.png)
+
+**Permission Rules > Add Row**
+
+![1710890503608](image/Build-Custom-Rest-HTTP-API/1710890503608.png)
+
+![1710890535525](image/Build-Custom-Rest-HTTP-API/1710890535525.png)
 
 **Save**
 
@@ -205,5 +219,103 @@ maka kita bisa lanjut ke tahap selanjut nya, yaitu **READ**
 Buat dahulu file `read.py` di dalam folder api tersebut. lalu isi kan code seperti ini
 
 ```python
+import frappe
+
+
+@frappe.whitelist( allow_guest=True,methods=['GET'] )
+def querryParam():
+    request = frappe.form_dict
+    data = request.get("data")
+    frappe.response['message'] = data
+    return
+
+
+@frappe.whitelist( allow_guest=True,methods=['GET'] )
+def toDoctype():
+	request = frappe.form_dict
+	namaDoctype = request.get("nama_doctype")
+	data = frappe.get_all(namaDoctype)
+	frappe.response['message'] = "OK!"
+	frappe.response['data'] = data
+	return
+
+@frappe.whitelist( allow_guest=True,methods=['GET'] )
+def getData():
+    data = frappe.get_all("Tutorial API")
+    frappe.response['data'] = data
+    frappe.response['message'] = "OK!"
+    return
+
+```
+
+### 5.3 Create
+
+> Filename: create.py
+
+```python
+import frappe
+
+@frappe.whitelist( allow_guest=True, methods=['POST'] )
+def create(nama):
+    new_data = frappe.new_doc("Tutorial API")
+    new_data.nama = nama
+    try:
+            new_data.insert()
+            frappe.response['message'] = "OK!"
+            frappe.response['data'] = new_data
+            return
+    except:
+           frappe.response['message'] = "Failed to insert data"
+           return
+
+```
+
+### 5.4 Update
+
+> Filename: update.py
+
+```python
+import frappe
+
+@frappe.whitelist( allow_guest=True, methods=['PUT'] )
+def update(id):
+    request = frappe.form_dict
+    nama = request.get("nama")
+    id = request.get("id")
+    try:
+        if nama != "":
+            frappe.db.set_value("Tutorial API", id, "nama", nama)
+            new_data = frappe.get_doc("Tutorial API", id)
+            frappe.response['message'] = "OK!"
+            frappe.response['data'] = new_data
+            return
+        else:
+            frappe.response['message'] = "Failure"
+            frappe.response['data'] = "Name is empty"
+            return
+    except:
+           frappe.response['message'] = "Failed to update data"
+           return
+
+
+```
+
+### 5.5 Delete
+
+> Filename: delete.py
+
+```python
+import frappe
+
+
+@frappe.whitelist( allow_guest=True, methods=['DELETE'] )
+def delete(id):
+	try:
+		frappe.db.delete("Tutorial API", {"name": id})
+		frappe.response['message'] = "OK!"
+		return
+	except:
+		frappe.response['message'] = "Failed to delete data"
+		return
 
 ```
