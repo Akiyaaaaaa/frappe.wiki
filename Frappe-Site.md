@@ -55,7 +55,8 @@ Current Site set to library.localhost
 ```
 
 Struktur drektori dari Frappe Site akan seperti di bawah ini.
-```plaintext
+
+```bash
 sites/your.site
 ├── indexes
 │   └── web_routes
@@ -73,9 +74,9 @@ File `site_config.json` berisi konfigurasi khusus untuk site ini yang sebaiknya 
 
 ```json
 {
- "db_name": "_ad03fa1a016ca1c4",
- "db_password": "pz1d2gN5y35ydRO5",
- "db_type": "mariadb"
+  "db_name": "_ad03fa1a016ca1c4",
+  "db_password": "pz1d2gN5y35ydRO5",
+  "db_type": "mariadb"
 }
 ```
 
@@ -83,12 +84,12 @@ Untuk membuat Frappe Site masuk ke dalam developer mode, edit file `site_config.
 
 ```json
 {
- "db_name": "_ad03fa1a016ca1c4",
- "db_password": "pz1d2gN5y35ydRO5",
- "db_type": "mariadb",
- "developer_mode" : 1
+  "db_name": "_ad03fa1a016ca1c4",
+  "db_password": "pz1d2gN5y35ydRO5",
+  "db_type": "mariadb",
+  "developer_mode": 1
 }
-````
+```
 
 Atau bisa menggunakan perintah di bawah ini.
 
@@ -107,11 +108,13 @@ bench --site $YOUR_SAITE_NAME add-to-hosts
 ```
 
 Setelah itu akses site di browser.
+
 ```
 http://your.site:8000
 ```
 
 Saat pertama kali mengakses site, masukkan credential seperti berikut.
+
 ```plaintext
 Username: administrator
 Password: The password you set when adding the site
