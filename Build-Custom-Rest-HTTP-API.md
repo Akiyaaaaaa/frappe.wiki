@@ -6,8 +6,29 @@
 
 - [Membuat Custom Rest HTTP Api](#membuat-custom-rest-http-api)
   - [List docs](#list-docs)
-  - [1.0 Membuat App Baru](#1-0-membuat-app-baru)
-    - [1.1 Bench Command new app](#1.1-bench-command-new-app)
+  - [1.0 Membuat App Baru](#10-membuat-app-baru)
+    - [1.1 Bench Command new app](#11-bench-command-new-app)
+    - [1.2 Installing app to site](#12-installing-app-to-site)
+    - [1.3 Pastikan app sudah terinstall di site](#13-pastikan-app-sudah-terinstall-di-site)
+  - [2.0 Membuat DocType](#20-membuat-doctype)
+    - [2.1 Masuk ke dalam frappe ui](#20-masuk-ke-dalam-frappe-ui)
+    - [2.2 Masuk ke dalam Page Build](#22-Masuk-ke-dalam-Page-Build)
+    - [2.3 Click shortcut DocType](#23-Click-shortcut-DocType)
+    - [2.4 Click add DocType](#24-Click-add-DocType)
+    - [2.5 Add new DocType](#25-Add-new-DocType)
+    - [2.6 Setup Table](#26-Setup-Table)
+    - [2.7 Menambahkan Role ke Doctype](#27-Menambahkan-Role-ke-Doctype)
+  - [3.0 Membuka VS-Code ke dalam apps](#30-Membuka-VS-Code-ke-dalam-apps)
+    - [3.1 Masuk ke directory frappe-bench atau init name kamu, setelah itu buka dir apps, dan buka dir app kamu](#31-Masuk-ke-directory-frappe-bench-atau-init-name-kamu-setelah-itu-buka-di-apps-dan-buka-dir-app-kamu)
+    - [3.2 Membuka VS-Code](#32-membuka-vs-code)
+  - [4.0 Membuat file api](#40-Membuat-file-api)
+  - [5.0 CRUD Dasar](#50-CRUD-Dasar)
+    - [5.1 Test API](#51-Test-API)
+    - [5.2 Read](52-Read)
+    - [5.3 Create](#53-Create)
+    - [5.4 Update](54-update)
+    - [5.5 Delete](#55-delete)
+    - [5.6 Referensi](#56-referensi)
 
 ## 1.0 Membuat App baru
 
@@ -116,7 +137,7 @@ Jika sudah click Create & Continue.
 
 ## 3.0 Membuka VS-Code ke dalam apps
 
-### 3.1 Masuk ke directory `frappe-bench` atau _init name_ kamu, setelah itu buka dir `apps`, dan buka dir app kamu.
+### 3.1 Masuk ke directory `frappe-bench` atau _init name_ kamu, setelah itu buka dir `apps`, dan buka dir app kamu
 
 ```bash
 cd frappe-bench/apps/tutorial_app/
@@ -317,5 +338,8 @@ def delete(id):
 	except:
 		frappe.response['message'] = "Failed to delete data"
 		return
-
 ```
+
+### 5.6 Referensi
+
+[Frappe Docukemntasi - Database Api](https://frappeframework.com/docs/user/en/api/database)
