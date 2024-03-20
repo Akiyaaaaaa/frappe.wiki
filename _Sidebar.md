@@ -2,7 +2,7 @@
 > # [Instalasi Frappe](https://github.com/Akiyaaaaaa/frappe/wiki/Instalasi-Frappe)
 > > ## [Ubuntu 22.04](https://github.com/Akiyaaaaaa/frappe/wiki/Ubuntu-22.04)
 > > ## Docker
-> # Setup Project
+> # [Setup Project](https://github.com/Akiyaaaaaa/frappe/wiki/Setup-Project)
 > > ## [Frappe App](https://github.com/Akiyaaaaaa/frappe/wiki/Frappe-App)
 > > ## [Frappe Site](https://github.com/Akiyaaaaaa/frappe/wiki/Frappe-Site)
 > # [API](https://github.com/Akiyaaaaaa/frappe/wiki/Build-Custom-Rest-HTTP-API)
