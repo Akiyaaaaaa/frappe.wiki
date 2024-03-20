@@ -19,3 +19,5 @@ The Frappe Framework provides several built-in apps that you can enable on your 
 1. A standalone instance of the Frappe Framework that runs one or more apps.
 2. Similar to a website, but specifically for running Frappe apps.
 3. Each site has its own configuration, database, and users
+
+> Next: [Frappe App](https://github.com/Akiyaaaaaa/frappe/wiki/Frappe-App)
