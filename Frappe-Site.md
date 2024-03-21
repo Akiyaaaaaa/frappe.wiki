@@ -142,6 +142,12 @@ bench --site your.site uninstall-app your_app_name
 
 > Ketika membuat site baru, Frappe default app akan otomatis terinstall ke dalam site tersebut.
 
+## Setting mode developer
+Untuk mensetting developer mode ini dia command nya.
+```bash
+bench set-config -g developer_mode 1
+```
+
 ## Mengapa Aplikasi Frappe Diinstal di Dalam Frappe Site?.
 
 Ada beberapa alasan penting mengapa aplikasi Frappe dirancang untuk diinstal di dalam Frappe site:
