@@ -1,7 +1,7 @@
 # [Welcome](https://github.com/Akiyaaaaaa/frappe/wiki)
 # [Instalasi Frappe](https://github.com/Akiyaaaaaa/frappe/wiki/Instalasi-Frappe)
 <details>
-<summary>[Instalasi Frappe](https://github.com/Akiyaaaaaa/frappe/wiki/Instalasi-Frappe)</summary>
+<summary>Instalasi Frappe</summary>
 - [Ubuntu 22.04](https://github.com/Akiyaaaaaa/frappe/wiki/Ubuntu-22.04)
 - [Docker](https://github.com/Akiyaaaaaa/frappe/wiki/Docker)
 </details>
