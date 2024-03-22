@@ -1,6 +1,5 @@
 # [Ubuntu 22.04](https://github.com/Akiyaaaaaa/frappe/wiki/Ubuntu-22.04)
 # Docker
-# Docker Frappe
 ## Notes
 > Mysql Root password : **123**
 ## Installing Docker
