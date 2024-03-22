@@ -1,4 +1,4 @@
-# Welcome
+# [Welcome](https://github.com/Akiyaaaaaa/frappe/wiki)
 # [Instalasi Frappe](https://github.com/Akiyaaaaaa/frappe/wiki/Instalasi-Frappe)
 <details>
   <summary>Setup Project</summary>
